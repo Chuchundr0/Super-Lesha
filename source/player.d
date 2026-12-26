@@ -36,6 +36,9 @@ private:
 		if(IsKeyPressed(KeyboardKey.KEY_SPACE)) {
 			speedY = -5.0f;
 		}
+		if(IsKeyReleased(KeyboardKey.KEY_SPACE)) {
+			speedY /= 2;
+		}
 		if(IsKeyDown(KeyboardKey.KEY_A) && !IsKeyDown(KeyboardKey.KEY_D)) {
 			position.x -= speedX;
 		} 
