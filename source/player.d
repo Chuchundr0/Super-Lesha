@@ -22,7 +22,7 @@ public:
 	
 private:
 	void management() {
-		const float GRAVITY = 6.5f;
+		const float GRAVITY = 8.5f;
 	
 		float deltaTime = GetFrameTime();
 		float targetSpeed = speedX < 0 ? 100.0f : -100.0f; 
@@ -37,7 +37,7 @@ private:
 			speedY = -5.0f;
 		}
 		if(IsKeyReleased(KeyboardKey.KEY_SPACE)) {
-			speedY /= 2;
+			speedY /= 2.0f;
 		}
 		if(IsKeyDown(KeyboardKey.KEY_A) && !IsKeyDown(KeyboardKey.KEY_D)) {
 			position.x -= speedX;
